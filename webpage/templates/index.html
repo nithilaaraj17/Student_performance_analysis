@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Data Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Student Performance Data Analysis</h1>
+        </header>
+
+        <div class="options-grid">
+            <a class="option-card" href="/top_performer">
+                <h2>Identify Top Performer</h2>
+            </a>
+
+            <a class="option-card" href="/subject_averages">
+                <h2>Calculate Subject Averages</h2>
+            </a>
+
+            <a class="option-card" href="/attendance">
+                <h2>Analyse Attendance</h2>
+            </a>
+
+            <a class="option-card" href="/study_hours">
+                <h2>Analyse Study Hours</h2>
+            </a>
+
+            <a class="option-card" href="/missing_values">
+                <h2>Check Missing Values</h2>
+            </a>
+
+            <a class="option-card" href="/all_records">
+                <h2>View All Student Records</h2>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

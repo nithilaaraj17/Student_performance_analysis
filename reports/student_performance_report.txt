@@ -1,0 +1,31 @@
+=== MISSING VALUES ===
+Total Missing Cells: 4
+Columns With Missing Data: 4
+Students With Missing Data: 4
+
+=== TOP PERFORMER ===
+Top Performer: Diya Patel (S102)
+Highest Total Marks: 372.0 / 400
+Top Average Marks: 93.0%
+Class Average Total: 316.62 / 400
+
+=== SUBJECT AVERAGES ===
+Overall Average: 79.16
+Highest Subject: Computer (80.46)
+Lowest Subject: English (78.42)
+
+=== ATTENDANCE ANALYSIS ===
+Average Attendance: 83.82%
+Highest Attendance: 97.0%
+Lowest Attendance: 65.0%
+Good (85%+): 6 students
+Average (75%-84%): 3 students
+Low (<75%): 3 students
+
+=== STUDY HOURS ANALYSIS ===
+Average Study Hours / Week: 14.09
+Maximum Hours / Week: 22.0
+Minimum Hours / Week: 5.0
+Avg Marks (15+ hrs/week): 89.21
+Avg Marks (< 15 hrs/week): 69.1
+
